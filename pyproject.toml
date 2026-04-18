@@ -1,0 +1,15 @@
+[project]
+name = "northwood-carbon-mcp"
+version = "0.1.0"
+description = "MCP server exposing Northwood Capital Partners portfolio carbon data as agent tools"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+]
+
+[project.scripts]
+northwood-carbon = "server:mcp.run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
